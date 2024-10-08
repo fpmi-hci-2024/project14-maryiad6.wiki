@@ -24,5 +24,6 @@ fc --> UC3
 @enduml
 ```
 </div>
+![](specification.svg)
 
 ### Сценарий "Добавить статью"

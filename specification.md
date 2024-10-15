@@ -9,7 +9,8 @@
 Пример функциональных в виде диаграммы:
 
 <div hidden="hidden">
-@startuml
+
+```plantuml
 left to right direction
 actor "Food Critic" as fc
 rectangle Restaurant {
@@ -20,7 +21,8 @@ rectangle Restaurant {
 fc --> UC1
 fc --> UC2
 fc --> UC3
-@enduml
+```
+
 </div>
 
 ![](specification.png)

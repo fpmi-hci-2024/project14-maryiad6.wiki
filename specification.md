@@ -8,7 +8,7 @@
 
 Пример функциональных в виде диаграммы:
 
-<div hidden>
+<div hidden="hidden">
 ```
 @startuml
 left to right direction
@@ -24,6 +24,6 @@ fc --> UC3
 @enduml
 ```
 </div>
-![](specification.svg)
+![](specification.png)
 
 ### Сценарий "Добавить статью"

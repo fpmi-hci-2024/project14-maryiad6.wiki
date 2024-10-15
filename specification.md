@@ -14,15 +14,28 @@
 ```plantuml
 @startuml
 left to right direction
-actor "Food Critic" as fc
-rectangle Restaurant {
-  usecase "Eat Food" as UC1
-  usecase "Pay for Food" as UC2
-  usecase "Drink" as UC3
+actor "blogger" as bl
+actor "viewer" as vw
+
+rectangle  Blog {
+  usecase "View   Article" as UC1
+  usecase "Posting Article" as UC2
+  usecase "Create Article" as UC3
+  usecase "Edit Article" as UC4
+  usecase "Delete Article" as UC5
+  usecase "Publish Article" as UC6
 }
-fc --> UC1
-fc --> UC2
-fc --> UC3
+
+
+bl --> UC1
+bl --> UC2
+
+vw --> UC2
+
+UC2 <|-- UC3
+UC2 <|-- UC4
+UC2 <|-- UC5
+UC2 <|-- UC6
 @enduml
 ```
 </details>

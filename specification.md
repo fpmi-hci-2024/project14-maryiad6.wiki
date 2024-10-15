@@ -25,5 +25,6 @@ fc --> UC3
 ```
 </div>
 ![](specification.png)
+![wewerwe](specification.png)
 
 ### Сценарий "Добавить статью"

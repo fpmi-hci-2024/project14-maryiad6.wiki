@@ -8,9 +8,11 @@
 
 Пример функциональных требований в виде диаграммы:
 
-<div hidden="hidden">
+<details>
+  <summary>Код диаграммы на языке PlantUML</summary>
 
 ```plantuml
+@startuml
 left to right direction
 actor "Food Critic" as fc
 rectangle Restaurant {
@@ -21,9 +23,9 @@ rectangle Restaurant {
 fc --> UC1
 fc --> UC2
 fc --> UC3
+@enduml
 ```
-
-</div>
+</details>
 
 ![](specification.png)
 

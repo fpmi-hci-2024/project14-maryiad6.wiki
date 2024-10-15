@@ -27,9 +27,4 @@ fc --> UC3
 
 ![](specification.png)]
 
-![specification](https://github.com/user-attachments/assets/41a92d04-3a42-40ea-9165-824862746bd0)
-
-
-![specification](https://github.com/user-attachments/assets/f79233b3-97d4-4144-8f8d-725a95c744f4)
-
 ### Сценарий "Добавить статью"

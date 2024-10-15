@@ -9,7 +9,6 @@
 Пример функциональных в виде диаграммы:
 
 <div hidden="hidden">
-```
 @startuml
 left to right direction
 actor "Food Critic" as fc
@@ -22,7 +21,6 @@ fc --> UC1
 fc --> UC2
 fc --> UC3
 @enduml
-```
 </div>
 
 ![](specification.png)
